@@ -5,4 +5,4 @@ The idea here is to prevent you from having to read Forge's codebase, which is p
 
 ### Summary
 
-* Provided utility functions
+* [Provided utility functions]{https://github.com/Lasbleic/gdmc_java_mod/wiki/Provided-utility-functions}
