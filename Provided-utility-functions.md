@@ -3,4 +3,4 @@ Every functions is a static method, situated in the class UtilityFunctions, in t
 
 #### Summary
 
-* setBlock
+* [setBlock](https://github.com/Lasbleic/gdmc_java_mod/wiki/setBlock)
