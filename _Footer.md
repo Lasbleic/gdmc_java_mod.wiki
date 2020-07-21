@@ -1,0 +1,1 @@
+[Go to summary page](https://github.com/Lasbleic/gdmc_java_mod/wiki/Welcome-to-the-gdmc_java_mod-wiki!)
