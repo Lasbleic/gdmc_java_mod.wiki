@@ -17,4 +17,12 @@ Return 1 if it is a success, else 0.
 ### Example
 
 To set an acacia slab, which is on the top half of the block, at 0, 0, at height 128, you can call:
-`UtilityFunctions.setBlock(world, Blocks.ACACIA_SLAB, 0, 128, 0, new Pair<>(BlockStateProperties.SLAB_TYPE, SlabType.TOP));`
+```Java
+UtilityFunctions.setBlock(
+    world, 
+    Blocks.ACACIA_SLAB, 
+    0, 
+    128, 
+    0, 
+    new Pair<>(BlockStateProperties.SLAB_TYPE, SlabType.TOP));
+```
